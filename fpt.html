@@ -1,0 +1,495 @@
+<html lang="vi">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Tuyển Dụng Nhân Viên FPT Telecom
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+ </head>
+ <body class="bg-gray-50 text-gray-900">
+  <header class="bg-fpt-white shadow-lg sticky top-0 z-50 border-b-2 border-fpt-orange">
+   <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+    <a class="flex items-center space-x-3" href="#home">
+     <img alt="Logo FPT Telecom đầy đủ gồm biểu tượng 3 màu xanh navy, cam, xanh lá cây và chữ FPT Telecom hiện đại" class="w-30 h-auto object-contain filter " height="56" src="https://www.lapmangwififpt.vn/wp-content/uploads/2023/02/logo-fpt.webp" width="180"/>
+    </a>
+    <nav>
+     <ul class="hidden md:flex space-x-12 font-bold text-fpt-navy">
+      <li>
+       <a class="hover:text-fpt-orange transition duration-300 relative group" href="#home">
+        Trang Chủ
+        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-fpt-orange transition-all duration-300 group-hover:w-full"></span>
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-fpt-orange transition duration-300 relative group" href="#jobs">
+        Vị Trí Tuyển Dụng
+        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-fpt-orange transition-all duration-300 group-hover:w-full"></span>
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-fpt-orange transition duration-300 relative group" href="#about">
+        Về Chúng Tôi
+        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-fpt-orange transition-all duration-300 group-hover:w-full"></span>
+       </a>
+      </li>
+      <li>
+       <a class="hover:text-fpt-orange transition duration-300 relative group" href="#contact">
+        Liên Hệ
+        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-fpt-orange transition-all duration-300 group-hover:w-full"></span>
+       </a>
+      </li>
+     </ul>
+     <button aria-label="Mở menu" class="md:hidden focus:outline-none p-2 rounded-lg hover:bg-fpt-light" id="menu-btn">
+      <i class="fas fa-bars text-2xl text-fpt-navy">
+      </i>
+     </button>
+    </nav>
+   </div>
+   <div class="md:hidden" id="mobile-menu" style="display:none;">
+    <ul class="flex flex-col space-y-4 bg-fpt-white px-6 py-6 border-t-2 border-fpt-orange shadow-xl">
+     <li>
+      <a class="block text-fpt-navy font-bold hover:text-fpt-orange transition duration-300 py-2" href="#home" onclick="toggleMenu()">
+       Trang Chủ
+      </a>
+     </li>
+     <li>
+      <a class="block text-fpt-navy font-bold hover:text-fpt-orange transition duration-300 py-2" href="#jobs" onclick="toggleMenu()">
+       Vị Trí Tuyển Dụng
+      </a>
+     </li>
+     <li>
+      <a class="block text-fpt-navy font-bold hover:text-fpt-orange transition duration-300 py-2" href="#about" onclick="toggleMenu()">
+       Về Chúng Tôi
+      </a>
+     </li>
+     <li>
+      <a class="block text-fpt-navy font-bold hover:text-fpt-orange transition duration-300 py-2" href="#contact" onclick="toggleMenu()">
+       Liên Hệ
+      </a>
+     </li>
+    </ul>
+   </div>
+  </header>
+  <main>
+   <section class="relative gradient-hero overflow-hidden" id="home">
+    <div class="absolute inset-0 bg-black opacity-10"></div>
+    <div class="container mx-auto px-6 py-24 flex flex-col-reverse md:flex-row items-center md:space-x-16 relative z-10">
+     <div class="md:w-1/2 text-center md:text-left text-fpt-white">
+      <h1 class="text-6xl font-extrabold leading-tight drop-shadow-2xl mb-6">
+       Cơ Hội Nghề Nghiệp Tại
+       <br/>
+    <span class="block mt-4">
+        <span style="color:navy;font-weight:bold;text-shadow: 2px 2px 4px rgba(0,0,0,0.3);">F</span>
+        <span style="color:#f97316;font-weight:bold;text-shadow: 2px 2px 4px rgba(0,0,0,0.3);">P</span>
+        <span style="color:#16a34a;font-weight:bold;text-shadow: 2px 2px 4px rgba(0,0,0,0.3);">T</span>
+        <span style="color:#ffffff;font-weight:bold;text-shadow: 2px 2px 4px rgba(0,0,0,0.3);"> Telecom</span>
+    </span>
+      </h1>
+      <p class="mt-8 text-xl max-w-xl drop-shadow-lg leading-relaxed">
+       Tham gia đội ngũ FPT Telecom để phát triển sự nghiệp trong lĩnh vực viễn thông hàng đầu Việt Nam. Chúng tôi tìm kiếm những tài năng trẻ, nhiệt huyết và sáng tạo.
+      </p>
+      <div class="mt-12 flex flex-col sm:flex-row gap-4">
+       <a class="inline-block px-10 py-4 bg-fpt-white text-fpt-navy font-bold rounded-full shadow-2xl hover:bg-fpt-orange hover:text-white transition duration-300 transform hover:scale-105" href="#jobs">
+        Xem Vị Trí Tuyển Dụng
+       </a>
+       <a class="inline-block px-10 py-4 border-2 border-fpt-white text-fpt-white font-bold rounded-full hover:bg-fpt-white hover:text-fpt-navy transition duration-300 transform hover:scale-105" href="#about">
+        Tìm Hiểu Thêm
+       </a>
+      </div>
+     </div>
+     <div class="md:w-1/2 mb-12 md:mb-0">
+      <img alt="Đội ngũ nhân viên FPT Telecom làm việc trong văn phòng hiện đại với thiết bị công nghệ cao, ánh sáng tự nhiên" class="rounded-3xl shadow-2xl mx-auto max-w-full border-4 border-fpt-white" height="500" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=500&fit=crop" width="600"/>
+     </div>
+    </div>
+    <svg class="absolute bottom-0 left-0 w-full" fill="none" height="80" preserveaspectratio="none" viewbox="0 0 1440 80" width="100%" xmlns="">
+     <path d="M0 80H1440V0C960 40 480 40 0 0V80Z" fill="white">
+     </path>
+    </svg>
+   </section>
+   <section class="bg-fpt-light py-24" id="jobs">
+    <div class="container mx-auto px-6 max-w-7xl">
+     <h2 class="text-5xl font-extrabold text-fpt-navy mb-6 text-center">
+      Các Vị Trí Tuyển Dụng
+     </h2>
+     <p class="text-xl text-gray-600 text-center mb-16 max-w-3xl mx-auto">
+      Khám phá những cơ hội nghề nghiệp tuyệt vời tại FPT Telecom và trở thành một phần của đội ngũ chuyên nghiệp, năng động
+     </p>
+     <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+      <article class="bg-fpt-white border-2 border-gray-100 rounded-3xl p-8 shadow-lg card-hover flex flex-col group">
+       <div class="w-16 h-16 bg-fpt-navy rounded-2xl flex items-center justify-center mb-6 group-hover:bg-fpt-orange transition duration-300">
+        <i class="fas fa-network-wired text-2xl text-fpt-white"></i>
+       </div>
+       <h3 class="text-2xl font-bold text-fpt-navy mb-4 group-hover:text-fpt-orange transition duration-300">
+        Kỹ Sư Mạng Viễn Thông
+       </h3>
+       <p class="text-gray-700 flex-grow mb-6 leading-relaxed">
+        Thiết kế, triển khai và bảo trì hệ thống mạng viễn thông của FPT Telecom, đảm bảo chất lượng dịch vụ tốt nhất cho khách hàng.
+       </p>
+       <ul class="list-none text-gray-600 space-y-2 mb-8">
+        <li class="flex items-center"><i class="fas fa-check-circle text-fpt-green mr-3"></i>Tốt nghiệp ngành CNTT, Viễn Thông</li>
+        <li class="flex items-center"><i class="fas fa-check-circle text-fpt-green mr-3"></i>Kinh nghiệm: 1-3 năm trong lĩnh vực mạng</li>
+        <li class="flex items-center"><i class="fas fa-check-circle text-fpt-green mr-3"></i>Cisco, Mikrotik, cấu hình router, switch</li>
+       </ul>
+       <a class="mt-auto inline-block px-8 py-4 bg-fpt-navy text-fpt-white font-bold rounded-full text-center hover:bg-fpt-orange transition duration-300 transform hover:scale-105 shadow-lg" href="#contact">
+        Ứng Tuyển Ngay
+       </a>
+      </article>
+      <article class="bg-fpt-white border-2 border-gray-100 rounded-3xl p-8 shadow-lg card-hover flex flex-col group">
+       <div class="w-16 h-16 bg-fpt-navy rounded-2xl flex items-center justify-center mb-6 group-hover:bg-fpt-orange transition duration-300">
+        <i class="fas fa-handshake text-2xl text-fpt-white"></i>
+       </div>
+       <h3 class="text-2xl font-bold text-fpt-navy mb-4 group-hover:text-fpt-orange transition duration-300">
+        Chuyên Viên Kinh Doanh
+       </h3>
+       <p class="text-gray-700 flex-grow mb-6 leading-relaxed">
+        Tìm kiếm và phát triển khách hàng mới, tư vấn các gói dịch vụ viễn thông phù hợp, đạt chỉ tiêu doanh số.
+       </p>
+       <ul class="list-none text-gray-600 space-y-2 mb-8">
+        <li class="flex items-center"><i class="fas fa-check-circle text-fpt-green mr-3"></i>Tốt nghiệp các ngành kinh tế, marketing</li>
+        <li class="flex items-center"><i class="fas fa-check-circle text-fpt-green mr-3"></i>Ưu tiên có kinh nghiệm bán hàng</li>
+        <li class="flex items-center"><i class="fas fa-check-circle text-fpt-green mr-3"></i>Giao tiếp, đàm phán, thuyết phục khách hàng</li>
+       </ul>
+       <a class="mt-auto inline-block px-8 py-4 bg-fpt-navy text-fpt-white font-bold rounded-full text-center hover:bg-fpt-orange transition duration-300 transform hover:scale-105 shadow-lg" href="#contact">
+        Ứng Tuyển Ngay
+       </a>
+      </article>
+      <article class="bg-fpt-white border-2 border-gray-100 rounded-3xl p-8 shadow-lg card-hover flex flex-col group">
+       <div class="w-16 h-16 bg-fpt-navy rounded-2xl flex items-center justify-center mb-6 group-hover:bg-fpt-orange transition duration-300">
+        <i class="fas fa-tools text-2xl text-fpt-white"></i>
+       </div>
+       <h3 class="text-2xl font-bold text-fpt-navy mb-4 group-hover:text-fpt-orange transition duration-300">
+        Nhân Viên Hỗ Trợ Kỹ Thuật
+       </h3>
+       <p class="text-gray-700 flex-grow mb-6 leading-relaxed">
+        Hỗ trợ khách hàng xử lý sự cố kỹ thuật, hướng dẫn sử dụng dịch vụ, đảm bảo sự hài lòng của khách hàng.
+       </p>
+       <ul class="list-none text-gray-600 space-y-2 mb-8">
+        <li class="flex items-center"><i class="fas fa-check-circle text-fpt-green mr-3"></i>Tốt nghiệp trung cấp trở lên ngành CNTT</li>
+        <li class="flex items-center"><i class="fas fa-check-circle text-fpt-green mr-3"></i>Ưu tiên có kinh nghiệm hỗ trợ kỹ thuật</li>
+        <li class="flex items-center"><i class="fas fa-check-circle text-fpt-green mr-3"></i>Kiên nhẫn, giao tiếp tốt, xử lý sự cố nhanh</li>
+       </ul>
+       <a class="mt-auto inline-block px-8 py-4 bg-fpt-navy text-fpt-white font-bold rounded-full text-center hover:bg-fpt-orange transition duration-300 transform hover:scale-105 shadow-lg" href="#contact">
+        Ứng Tuyển Ngay
+       </a>
+      </article>
+      <article class="bg-fpt-white border-2 border-gray-100 rounded-3xl p-8 shadow-lg card-hover flex flex-col group">
+       <div class="w-16 h-16 bg-fpt-navy rounded-2xl flex items-center justify-center mb-6 group-hover:bg-fpt-orange transition duration-300">
+        <i class="fas fa-bullhorn text-2xl text-fpt-white"></i>
+       </div>
+       <h3 class="text-2xl font-bold text-fpt-navy mb-4 group-hover:text-fpt-orange transition duration-300">
+        Chuyên Viên Marketing
+       </h3>
+       <p class="text-gray-700 flex-grow mb-6 leading-relaxed">
+        Lên kế hoạch và triển khai các chiến dịch marketing nhằm quảng bá thương hiệu và dịch vụ của FPT Telecom.
+       </p>
+       <ul class="list-none text-gray-600 space-y-2 mb-8">
+        <li class="flex items-center"><i class="fas fa-check-circle text-fpt-green mr-3"></i>Tốt nghiệp ngành Marketing, Truyền thông</li>
+        <li class="flex items-center"><i class="fas fa-check-circle text-fpt-green mr-3"></i>Kinh nghiệm: 1-2 năm trong lĩnh vực marketing</li>
+        <li class="flex items-center"><i class="fas fa-check-circle text-fpt-green mr-3"></i>Digital marketing, SEO, content</li>
+       </ul>
+       <a class="mt-auto inline-block px-8 py-4 bg-fpt-navy text-fpt-white font-bold rounded-full text-center hover:bg-fpt-orange transition duration-300 transform hover:scale-105 shadow-lg" href="#contact">
+        Ứng Tuyển Ngay
+       </a>
+      </article>
+      <article class="bg-fpt-white border-2 border-gray-100 rounded-3xl p-8 shadow-lg card-hover flex flex-col group">
+       <div class="w-16 h-16 bg-fpt-navy rounded-2xl flex items-center justify-center mb-6 group-hover:bg-fpt-orange transition duration-300">
+        <i class="fas fa-headset text-2xl text-fpt-white"></i>
+       </div>
+       <h3 class="text-2xl font-bold text-fpt-navy mb-4 group-hover:text-fpt-orange transition duration-300">
+        Nhân Viên Chăm Sóc Khách Hàng
+       </h3>
+       <p class="text-gray-700 flex-grow mb-6 leading-relaxed">
+        Tiếp nhận và giải đáp thắc mắc của khách hàng qua điện thoại và các kênh trực tuyến, đảm bảo dịch vụ khách hàng tốt nhất.
+       </p>
+       <ul class="list-none text-gray-600 space-y-2 mb-8">
+        <li class="flex items-center"><i class="fas fa-check-circle text-fpt-green mr-3"></i>Tốt nghiệp trung cấp trở lên</li>
+        <li class="flex items-center"><i class="fas fa-check-circle text-fpt-green mr-3"></i>Ưu tiên có kinh nghiệm chăm sóc khách hàng</li>
+        <li class="flex items-center"><i class="fas fa-check-circle text-fpt-green mr-3"></i>Giao tiếp, xử lý tình huống, kiên nhẫn</li>
+       </ul>
+       <a class="mt-auto inline-block px-8 py-4 bg-fpt-navy text-fpt-white font-bold rounded-full text-center hover:bg-fpt-orange transition duration-300 transform hover:scale-105 shadow-lg" href="#contact">
+        Ứng Tuyển Ngay
+       </a>
+      </article>
+      <article class="bg-fpt-white border-2 border-gray-100 rounded-3xl p-8 shadow-lg card-hover flex flex-col group">
+       <div class="w-16 h-16 bg-fpt-navy rounded-2xl flex items-center justify-center mb-6 group-hover:bg-fpt-orange transition duration-300">
+        <i class="fas fa-wrench text-2xl text-fpt-white"></i>
+       </div>
+       <h3 class="text-2xl font-bold text-fpt-navy mb-4 group-hover:text-fpt-orange transition duration-300">
+        Kỹ Thuật Viên Lắp Đặt
+       </h3>
+       <p class="text-gray-700 flex-grow mb-6 leading-relaxed">
+        Thực hiện lắp đặt, bảo trì các thiết bị viễn thông tại nhà khách hàng, đảm bảo tiến độ và chất lượng công việc.
+       </p>
+       <ul class="list-none text-gray-600 space-y-2 mb-8">
+        <li class="flex items-center"><i class="fas fa-check-circle text-fpt-green mr-3"></i>Tốt nghiệp trung cấp kỹ thuật</li>
+        <li class="flex items-center"><i class="fas fa-check-circle text-fpt-green mr-3"></i>Ưu tiên có kinh nghiệm lắp đặt viễn thông</li>
+        <li class="flex items-center"><i class="fas fa-check-circle text-fpt-green mr-3"></i>Kỹ thuật, cẩn thận, chịu khó di chuyển</li>
+       </ul>
+       <a class="mt-auto inline-block px-8 py-4 bg-fpt-navy text-fpt-white font-bold rounded-full text-center hover:bg-fpt-orange transition duration-300 transform hover:scale-105 shadow-lg" href="#contact">
+        Ứng Tuyển Ngay
+       </a>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section class="bg-fpt-white py-24" id="about">
+    <div class="container mx-auto px-6 max-w-6xl">
+     <h2 class="text-5xl font-extrabold text-fpt-navy mb-6 text-center">
+      Về FPT Telecom
+     </h2>
+     <p class="text-xl text-gray-600 text-center mb-16 max-w-3xl mx-auto">
+      Công ty viễn thông hàng đầu Việt Nam với hơn 20 năm kinh nghiệm phát triển
+     </p>
+     <div class="flex flex-col lg:flex-row items-center lg:space-x-16">
+      <div class="lg:w-1/2 mb-12 lg:mb-0">
+       <img alt="Trụ sở chính của FPT Telecom với kiến trúc hiện đại, tòa nhà cao tầng kính xanh và logo FPT Telecom lớn phía trước" class="rounded-3xl shadow-2xl mx-auto max-w-full border-4 border-fpt-orange" height="400" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=400&fit=crop" width="600"/>
+      </div>
+      <div class="lg:w-1/2 text-gray-700 text-lg space-y-8">
+       <div class="bg-fpt-light p-6 rounded-2xl border-l-4 border-fpt-orange">
+        <h3 class="text-2xl font-bold text-fpt-navy mb-3">Sứ Mệnh</h3>
+        <p>
+         FPT Telecom là một trong những nhà cung cấp dịch vụ viễn thông hàng đầu tại Việt Nam, thuộc tập đoàn FPT. Chúng tôi cung cấp các dịch vụ internet cáp quang, truyền hình số, và các giải pháp công nghệ thông tin tiên tiến.
+        </p>
+       </div>
+       <div class="bg-fpt-light p-6 rounded-2xl border-l-4 border-fpt-green">
+        <h3 class="text-2xl font-bold text-fpt-navy mb-3">Tầm Nhìn</h3>
+        <p>
+         Với hơn 20 năm kinh nghiệm, FPT Telecom cam kết mang đến cho khách hàng những sản phẩm và dịch vụ chất lượng cao, đồng thời tạo môi trường làm việc chuyên nghiệp, sáng tạo và thân thiện cho nhân viên.
+        </p>
+       </div>
+       <div class="bg-fpt-light p-6 rounded-2xl border-l-4 border-fpt-navy">
+        <h3 class="text-2xl font-bold text-fpt-navy mb-3">Cơ Hội</h3>
+        <p>
+         Tham gia FPT Telecom, bạn sẽ có cơ hội phát triển bản thân, làm việc cùng đội ngũ chuyên gia hàng đầu và góp phần vào sự phát triển của ngành viễn thông Việt Nam.
+        </p>
+       </div>
+      </div>
+     </div>
+     <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      <div class="bg-fpt-light p-6 rounded-2xl">
+       <div class="text-3xl font-bold text-fpt-navy mb-2">20+</div>
+       <div class="text-gray-600">Năm Kinh Nghiệm</div>
+      </div>
+      <div class="bg-fpt-light p-6 rounded-2xl">
+       <div class="text-3xl font-bold text-fpt-orange mb-2">5M+</div>
+       <div class="text-gray-600">Khách Hàng</div>
+      </div>
+      <div class="bg-fpt-light p-6 rounded-2xl">
+       <div class="text-3xl font-bold text-fpt-green mb-2">1000+</div>
+       <div class="text-gray-600">Nhân Viên</div>
+      </div>
+      <div class="bg-fpt-light p-6 rounded-2xl">
+       <div class="text-3xl font-bold text-fpt-navy mb-2">63</div>
+       <div class="text-gray-600">Tỉnh Thành</div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="bg-fpt-light py-24" id="contact">
+    <div class="container mx-auto px-6 max-w-4xl">
+     <h2 class="text-5xl font-extrabold text-fpt-navy mb-6 text-center">
+      Liên Hệ Ứng Tuyển
+     </h2>
+     <p class="text-xl text-gray-600 text-center mb-16 max-w-2xl mx-auto">
+      Hãy gửi thông tin của bạn để chúng tôi có thể liên hệ và tư vấn về cơ hội nghề nghiệp phù hợp
+     </p>
+     <form action="mailto:tuyendung@fpttelecom.vn" class="bg-fpt-white rounded-3xl shadow-2xl p-12 border-t-4 border-fpt-orange" enctype="text/plain" method="POST" novalidate="">
+      <div class="grid md:grid-cols-2 gap-8">
+       <div>
+        <label class="block mb-3 font-bold text-fpt-navy text-lg" for="name">
+         <i class="fas fa-user text-fpt-orange mr-2"></i>Họ và Tên
+        </label>
+        <input class="w-full px-6 py-4 border-2 border-gray-200 rounded-2xl focus:outline-none focus:border-fpt-orange focus:ring-4 focus:ring-fpt-orange focus:ring-opacity-20 transition text-lg" id="name" name="Họ và Tên" placeholder="Nhập họ và tên của bạn" required="" type="text"/>
+       </div>
+       <div>
+        <label class="block mb-3 font-bold text-fpt-navy text-lg" for="email">
+         <i class="fas fa-envelope text-fpt-orange mr-2"></i>Email
+        </label>
+        <input class="w-full px-6 py-4 border-2 border-gray-200 rounded-2xl focus:outline-none focus:border-fpt-orange focus:ring-4 focus:ring-fpt-orange focus:ring-opacity-20 transition text-lg" id="email" name="Email" placeholder="Nhập email của bạn" required="" type="email"/>
+       </div>
+      </div>
+      <div class="grid md:grid-cols-2 gap-8 mt-8">
+       <div>
+        <label class="block mb-3 font-bold text-fpt-navy text-lg" for="phone">
+         <i class="fas fa-phone text-fpt-orange mr-2"></i>Số Điện Thoại
+        </label>
+        <input class="w-full px-6 py-4 border-2 border-gray-200 rounded-2xl focus:outline-none focus:border-fpt-orange focus:ring-4 focus:ring-fpt-orange focus:ring-opacity-20 transition text-lg" id="phone" name="Số Điện Thoại" placeholder="Nhập số điện thoại của bạn" required="" type="tel"/>
+       </div>
+       <div>
+        <label class="block mb-3 font-bold text-fpt-navy text-lg" for="position">
+         <i class="fas fa-briefcase text-fpt-orange mr-2"></i>Vị Trí Ứng Tuyển
+        </label>
+        <select class="w-full px-6 py-4 border-2 border-gray-200 rounded-2xl focus:outline-none focus:border-fpt-orange focus:ring-4 focus:ring-fpt-orange focus:ring-opacity-20 transition text-lg" id="position" name="Vị Trí Ứng Tuyển" required="">
+         <option disabled="" selected="" value="">
+          Chọn vị trí
+         </option>
+         <option value="Kỹ Sư Mạng Viễn Thông">
+          Kỹ Sư Mạng Viễn Thông
+         </option>
+         <option value="Chuyên Viên Kinh Doanh">
+          Chuyên Viên Kinh Doanh
+         </option>
+         <option value="Nhân Viên Hỗ Trợ Kỹ Thuật">
+          Nhân Viên Hỗ Trợ Kỹ Thuật
+         </option>
+         <option value="Chuyên Viên Marketing">
+          Chuyên Viên Marketing
+         </option>
+         <option value="Nhân Viên Chăm Sóc Khách Hàng">
+          Nhân Viên Chăm Sóc Khách Hàng
+         </option>
+         <option value="Kỹ Thuật Viên Lắp Đặt">
+          Kỹ Thuật Viên Lắp Đặt
+         </option>
+        </select>
+       </div>
+      </div>
+      <div class="mt-8">
+       <label class="block mb-3 font-bold text-fpt-navy text-lg" for="message">
+        <i class="fas fa-comment text-fpt-orange mr-2"></i>Lời Nhắn / Thông Tin Thêm
+       </label>
+       <textarea class="w-full px-6 py-4 border-2 border-gray-200 rounded-2xl focus:outline-none focus:border-fpt-orange focus:ring-4 focus:ring-fpt-orange focus:ring-opacity-20 transition text-lg" id="message" name="Lời Nhắn" placeholder="Bạn có thể để lại lời nhắn hoặc thông tin thêm" rows="6"></textarea>
+      </div>
+      <button class="w-full mt-10 bg-fpt-navy text-fpt-white font-bold py-5 text-xl rounded-3xl hover:bg-fpt-orange transition duration-300 transform hover:scale-105 shadow-lg" type="submit">
+       <i class="fas fa-paper-plane mr-3"></i>Gửi Ứng Tuyển
+      </button>
+     </form>
+     <div class="mt-16 grid md:grid-cols-3 gap-8 text-center">
+      <div class="bg-fpt-white p-8 rounded-2xl shadow-lg border-t-4 border-fpt-orange">
+       <div class="w-16 h-16 bg-fpt-orange rounded-full flex items-center justify-center mx-auto mb-4">
+        <i class="fas fa-phone-alt text-2xl text-fpt-white"></i>
+       </div>
+       <h3 class="text-xl font-bold text-fpt-navy mb-2">Hotline</h3>
+       <p class="text-fpt-orange font-bold text-lg">1900 6600</p>
+      </div>
+      <div class="bg-fpt-white p-8 rounded-2xl shadow-lg border-t-4 border-fpt-green">
+       <div class="w-16 h-16 bg-fpt-green rounded-full flex items-center justify-center mx-auto mb-4">
+        <i class="fas fa-envelope text-2xl text-fpt-white"></i>
+       </div>
+       <h3 class="text-xl font-bold text-fpt-navy mb-2">Email</h3>
+       <p class="text-fpt-green font-bold text-lg">tuyendung@fpttelecom.vn</p>
+      </div>
+      <div class="bg-fpt-white p-8 rounded-2xl shadow-lg border-t-4 border-fpt-navy">
+       <div class="w-16 h-16 bg-fpt-navy rounded-full flex items-center justify-center mx-auto mb-4">
+        <i class="fas fa-map-marker-alt text-2xl text-fpt-white"></i>
+       </div>
+       <h3 class="text-xl font-bold text-fpt-navy mb-2">Địa Chỉ</h3>
+       <p class="text-fpt-navy font-bold">Tòa nhà FPT, 17 Duy Tân, Cầu Giấy, Hà Nội</p>
+      </div>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer class="bg-fpt-navy text-fpt-white py-8 mt-16">
+   <div class="container mx-auto px-6">
+    <div class="flex flex-col md:flex-row justify-between items-center">
+     <div class="mb-4 md:mb-0">
+      <p class="text-lg font-semibold">© 2025 FPT Telecom</p>
+      <p class="text-sm opacity-80">Bản quyền thuộc về FPT Telecom.</p>
+     </div>
+     <div class="flex space-x-6">
+      <a href="#" class="text-fpt-white hover:text-fpt-orange transition duration-300">
+       <i class="fab fa-facebook-f text-xl"></i>
+      </a>
+      <a href="#" class="text-fpt-white hover:text-fpt-orange transition duration-300">
+       <i class="fab fa-linkedin-in text-xl"></i>
+      </a>
+      <a href="#" class="text-fpt-white hover:text-fpt-orange transition duration-300">
+       <i class="fab fa-youtube text-xl"></i>
+      </a>
+     </div>
+    </div>
+   </div>
+  </footer>
+  <script>
+   const menuBtn = document.getElementById('menu-btn');
+   const mobileMenu = document.getElementById('mobile-menu');
+   function toggleMenu() {
+     if (mobileMenu.style.display === 'none' || mobileMenu.style.display === '') {
+       mobileMenu.style.display = 'block';
+     } else {
+       mobileMenu.style.display = 'none';
+     }
+   }
+   menuBtn.addEventListener('click', toggleMenu);
+  </script>
+  <style>
+   :root {
+     --fpt-navy: #1e3a8a;
+     --fpt-orange: #f97316;
+     --fpt-green: #16a34a;
+     --fpt-white: #ffffff;
+     --fpt-light-gray: #f8fafc;
+   }
+   
+   .text-fpt-navy {
+     color: var(--fpt-navy);
+   }
+   .text-fpt-orange {
+     color: var(--fpt-orange);
+   }
+   .text-fpt-green {
+     color: var(--fpt-green);
+   }
+   .text-fpt-white {
+     color: var(--fpt-white);
+   }
+   
+   .bg-fpt-navy {
+     background-color: var(--fpt-navy);
+   }
+   .bg-fpt-orange {
+     background-color: var(--fpt-orange);
+   }
+   .bg-fpt-green {
+     background-color: var(--fpt-green);
+   }
+   .bg-fpt-white {
+     background-color: var(--fpt-white);
+   }
+   .bg-fpt-light {
+     background-color: var(--fpt-light-gray);
+   }
+   
+   .hover\:bg-fpt-green:hover {
+     background-color: var(--fpt-green);
+   }
+   .hover\:bg-fpt-orange:hover {
+     background-color: var(--fpt-orange);
+   }
+   .hover\:text-fpt-navy:hover {
+     color: var(--fpt-navy);
+   }
+   
+   .focus\:ring-fpt-orange:focus {
+     --tw-ring-color: var(--fpt-orange);
+   }
+   
+   .border-fpt-navy {
+     border-color: var(--fpt-navy);
+   }
+   
+   .gradient-hero {
+     background: linear-gradient(135deg, var(--fpt-navy) 0%, var(--fpt-orange) 50%, var(--fpt-green) 100%);
+   }
+   
+   .card-hover {
+     transition: all 0.3s ease;
+   }
+   
+   .card-hover:hover {
+     transform: translateY(-8px);
+     box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+   }
+  </style>
+ </body>
+</html>
